@@ -1,0 +1,385 @@
+/*Header  */
+@media screen and (min-width: 320px) and (max-width: 768px) {
+  .head-1 .a-1 {
+    font-size: 16px;
+  }
+
+  .search-hidden {
+    display: none;
+  }
+
+  .d-none {
+    display: block;
+    color: white;
+  }
+
+  .hover-links a {
+    display: none;
+  }
+
+  .header-buttons {
+    display: none;
+  }
+}
+
+@media screen and (min-width: 769px) and (max-width: 1279px) {
+  .header-buttons {
+    display: none;
+  }
+
+  .hover-links a {
+    display: none;
+  }
+
+  .d-none {
+    display: block;
+    color: white;
+  }
+
+  .search-bar-icon {
+    display: none;
+  }
+}
+
+/* Main Section */
+
+@media screen and (min-width: 320px) and (max-width: 768px) {
+  .bg-image {
+    padding: 75px 20px;
+  }
+
+  .content .h1 {
+    font-size: 36px;
+    color: #f9fafb;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 35px;
+  }
+
+  .content h3 {
+    font-size: 24px;
+  }
+
+  .content p {
+    font-size: 16px;
+    margin-top: 30px;
+    padding-left: 5px;
+    padding-right: 5px;
+    /* margin-top: 70px; */
+  }
+
+  .buttons {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .box {
+    gap: 15px;
+    padding: 5px;
+  }
+}
+
+/* Detail Section */
+
+.detail-section {
+  background-color: #0e121b;
+  text-align: center;
+  /* height: 1150px; */
+  /* width: 100%; */
+}
+
+.detail-content {
+  padding-top: 50px;
+}
+
+.detail-content h1 {
+  font-size: 30px;
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0px 0px 32px;
+  color: white;
+}
+
+.detail-content p {
+  color: #a1a1a1;
+  font-size: 18px;
+  font-family: Arial, Helvetica, sans-serif;
+  margin: auto;
+  padding: 10px;
+}
+
+@media screen and (min-width: 320px) and(max-width: 768px) {
+  .detail-section {
+    justify-content: center;
+    text-align: center;
+    padding: 64px 16px;
+  }
+
+  .detail-content p {
+    padding: 0px;
+    font-size: 1.112rem;
+    line-height: 1.75rem;
+    width: auto;
+    height: auto;
+  }
+
+  .detail-content h1 {
+    font-size: 24px;
+  }
+}
+
+/* Info Article */
+
+@media screen and (min-width: 1025px) and (max-width: 1265px) {
+  .banners {
+    padding: 0px 8px;
+  }
+
+  .banner {
+    width: 32%;
+  }
+
+  .info-img {
+    width: 100%;
+  }
+
+  .info-img-2 {
+    width: 100%;
+  }
+
+  .info-img-3 {
+    width: 100%;
+  }
+}
+
+@media screen and (min-width: 320px) and (max-width: 768px) {
+  .info-section {
+    padding: 64px 16px;
+  }
+
+  .info-article {
+    flex-direction: column;
+  }
+
+  .banners {
+    flex-direction: column;
+  }
+
+  .info-extra-area {
+    flex-direction: column;
+  }
+
+  .heading {
+    font-size: 24px;
+  }
+
+  .banner {
+    width: 320px;
+    flex-wrap: wrap;
+    flex-direction: column;
+    /* display: none; */
+  }
+
+  .banner-content {
+    padding: 24px 0px;
+  }
+
+  .info-area {
+    padding: 64px 0px;
+    margin: auto;
+  }
+
+  .info-h1 {
+    font-size: 24px;
+  }
+
+  .info-h2 {
+    font-size: 24px;
+  }
+
+  .logo-p {
+    padding: 10px;
+  }
+
+  .logos {
+    /* display: grid; */
+    /* grid-template-columns: repeat(2, 1fr); */
+    align-items: center;
+    justify-content: center;
+  }
+
+  .info-img {
+    width: 100%;
+  }
+
+  .info-img-2 {
+    width: 100%;
+  }
+
+  .info-img-3 {
+    width: 100%;
+  }
+}
+
+@media screen and (min-width: 400px) and (max-width: 768px) {
+  .banner {
+    width: 100%;
+  }
+}
+
+@media screen and (min-width: 769px) and (max-width: 1024px) {
+  .banners {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .banner {
+    width: 366px;
+  }
+
+  .info-img {
+    width: 366px;
+  }
+
+  .info-img-2 {
+    width: 366px;
+  }
+
+  .info-img-3 {
+    width: 366px;
+  }
+}
+
+@media screen and (min-width: 769px) and (max-width: 1024px) {
+  .info-area {
+    padding: 4rem;
+    margin: auto;
+  }
+
+  .info-extra-area {
+    gap: 10px;
+  }
+}
+
+/* Companies Section */
+
+@media screen and (min-width: 320px) and (max-width: 768px) {
+  .logos {
+    justify-content: center;
+  }
+}
+
+@media screen and (min-width: 769px) and (max-width: 1024px) {
+  .logos {
+    justify-content: center;
+  }
+}
+
+/* Courses Area */
+
+@media screen and (min-width: 320px) and (max-width: 768px) {
+  .courses-area {
+    text-align: center;
+    padding: 30px 0px;
+  }
+
+  .course-para {
+    margin: auto;
+  }
+
+  .courses-area h1 {
+    font-size: 24px;
+  }
+
+  .course-banners {
+    width: 96%;
+    min-height: 180px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    margin: 10px auto;
+  }
+
+  .course-banner {
+    margin: 10px auto;
+    padding: 0px;
+    width: 100%;
+  }
+
+  .courses-content {
+    align-items: center;
+  }
+}
+
+/* Testimonal Section */
+
+@media screen and (min-width: 320px) and (max-width: 425px) {
+  .testimonal-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .t-banner {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    padding: 48px 16px;
+  }
+
+  .test-banner {
+    /* height: 250px; */
+    width: 200px;
+  }
+
+  .test-banner p {
+    font-size: 16px;
+  }
+
+  .test-banner-content p {
+    font-size: 14px;
+  }
+
+  .banner-heading {
+    margin: 0px auto;
+  }
+}
+
+/* Journey Section */
+
+@media screen and (min-width: 320px) and (max-width: 768px) {
+  .journey-background h1 {
+    margin: 10px;
+    font-size: 1rem;
+    line-height: 20px;
+  }
+
+  .Start-button {
+    width: 100%;
+  }
+}
+
+@media screen and (min-width: 769px) and (max-width: 1024px) {
+  .journey-background h1 {
+    font-size: 48px;
+  }
+}
+
+/* Footer */
+
+@media screen and (min-width: 320px) and (max-width: 768px) {
+  footer {
+    padding: 32px 16px;
+  }
+
+  .footer {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 40px;
+    row-gap: 40px;
+  }
+
+  .last {
+    font-size: 14px;
+    margin: 32px 0px 0px;
+    padding: 0px;
+    text-align: center;
+  }
+}
